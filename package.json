@@ -1,0 +1,49 @@
+{
+  "name": "dsh-personal-profile",
+  "version": "0.1.0",
+  "description": "DSH 个人画像插件：新会话自动读取个人画像，每天结束时回顾各工作区对话并更新 GitHub 画像仓库。",
+  "type": "module",
+  "icon": "icon.svg",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dizzerwhx/dsh-personal-profile.git"
+  },
+  "homepage": "https://github.com/dizzerwhx/dsh-personal-profile#readme",
+  "bugs": {
+    "url": "https://github.com/dizzerwhx/dsh-personal-profile/issues"
+  },
+  "scripts": {
+    "test": "node test/plugin.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "package.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "personal-profile",
+    "memory",
+    "schedule"
+  ],
+  "license": "MIT"
+}

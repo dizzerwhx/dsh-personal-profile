@@ -1,0 +1,13 @@
+# 安装时由 DSH 合并进 profile 的插件默认配置。
+# profileDir 未设置时读取 ~/personal-ai-profile；pythonPath 未设置时自动查找
+# DSH_PYTHON 或 DSH 自带 Python。个人路径请放在本机 profile 的补丁层，不要写入包。
+- insert:
+    - id: personal-profile
+      name: dsh-personal-profile
+      config:
+        timezone: Asia/Shanghai
+        updateEnabled: true
+        updateTime: '23:30'
+        digestMaxChars: 30000
+        injectionMaxChars: 24000
+        commandTimeoutMs: 180000
